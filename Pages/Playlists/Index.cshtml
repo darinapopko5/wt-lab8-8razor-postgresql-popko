@@ -1,0 +1,5 @@
+@page
+@model WtLab8Music.Pages.Playlists.IndexModel
+@{ ViewData["Title"]="Плейлисты"; }
+<div class="mb-4"><span class="text-primary fw-semibold">POSTGRESQL</span><h1 class="fw-bold">Плейлисты</h1><p class="text-muted">Записей: @Model.Items.Count</p></div>
+<div class="row g-3">@foreach(var item in Model.Items){<div class="col-md-6 col-lg-4"><div class="card music-card shadow-sm h-100"><div class="card-body"><h5 class="fw-bold">@item.Name</h5><p class="text-muted mb-1">Name: @item.Name</p><p class="text-muted mb-1">Description: @item.Description</p><p class="text-muted mb-1">CreatedAt: @item.CreatedAt</p></div></div></div>}</div>

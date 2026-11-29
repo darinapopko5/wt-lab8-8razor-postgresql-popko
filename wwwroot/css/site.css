@@ -1,0 +1,7 @@
+:root { --ink: #18212b; --surface: #f4f6f8; }
+body { background: var(--surface); color: var(--ink); min-height: 100vh; }
+.hero { background: linear-gradient(120deg,#18212b,#394b5c); color: #fff; border-radius: 1.5rem; }
+.music-card { border: 0; border-radius: 1.1rem; transition: transform .18s ease, box-shadow .18s ease; }
+.music-card:hover { transform: translateY(-3px); box-shadow: 0 1rem 2rem rgba(18,30,42,.12)!important; }
+.duration { font-variant-numeric: tabular-nums; }
+.form-shell { max-width: 760px; margin-inline: auto; }
